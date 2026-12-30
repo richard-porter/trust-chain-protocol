@@ -13,7 +13,7 @@
 **Parent documents:**
 
 - [`eml-spec-v0.1.md`](./eml-spec-v0.1.md) — full EML/IGL relationship specification (§14)
-- [`eml-minimal-slice-v0.1.md`](./eml-minimal-slice-v0.1.md) — ACG + Degradation Protocol specification
+- [EML minimal slice v0.1](eml-minimal-slice-v.01.md) — ACG + Degradation Protocol specification
 
 **Gates:** EML v0.2
 
